@@ -39,6 +39,10 @@
     ]
   },
   "resolutions": {
-    "follow-redirects": "^1.16.2"
+    "follow-redirects": "^1.16.2",
+    "cross-spawn": "^7.1.2",
+    "jest/**/glob": "^14.0.7",
+    "jest/**/minimatch": "^11.0.10",
+    "**/flat-cache/rimraf": "^6.1.4"
   }
 }
